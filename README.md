@@ -3,3 +3,56 @@
 A continuación, se presenta la segunda tarea del curso. La tarea consiste en resolver un problema de diseño aplicando la teoría de Esfuerzo Lógico para proponer y comparar dos soluciones distintas, evaluando su desempeño en términos de retardo de propagación y consumo de potencia. Posteriormente, se debe llevar a cabo el diseño físico (layout) de ambos circuitos, optimizando el trazado para minimizar capacitancias parásitas. Finalmente, se realizarán simulaciones post-trazado, incluyendo las parásitas, para comparar los resultados prácticos contra las predicciones teóricas y analizar la validez de los métodos de estimación utilizados.
 ## Parte I:
 Se presentará la resolución del problema 9.4 planteado en [1], mediante el análisis de dos posibles implementaciones de un circuito digital, utilizando como base la teoría de Esfuerzo Lógico. Se estimarán los retardos de propagación y el consumo de potencia para dos alternativas de diseño: una basada en el uso de compuertas lógicas simples en cascada y otra mediante una compuerta lógica compleja. A continuación, se expone la implementación utilizando compuertas simples:
+<p align="center">
+  <img src="imag/comp_simples (2).png" alt="Diagrama" width="650">
+</p>
+
+Los resultados obtenidos fueron:
+
+- **Número de etapas (N):**
+
+  <p align="center">$N = 2$</p>
+
+- **Ganancia lógica (G):**
+
+<p align="center"> $G = \left( \frac{5}{3} \right) \times \left( \frac{5}{3} \right)$ </p> <p align="center"> $G = \frac{25}{9}$ </p>
+
+
+- **Esfuerzo de carga (H):**
+<p align="center"> $C_{load} = 500\lambda$ </p> <p align="center"> $C_{in} = 30\lambda$ </p>
+<p align="center"> $H = \frac{500\lambda}{30\lambda}$ </p>
+  <p align="center">$H = \frac{50}{3}$</p>
+
+- **Balance de la red (B):**
+
+  <p align="center">$B = 1$</p>
+
+- **Retardos parasitarios (P):**
+
+<p align="center"> $P = 2 + 2$ </p> <p align="center"> $P = 4$ </p>
+
+- **Esfuerzo total (F):**
+
+<p align="center"> $F = G \times B \times H$ </p> <p align="center"> $F = \frac{25}{9} \times 1 \times \frac{50}{3}$ </p> <p align="center"> $F = \frac{1250}{27}$ </p> <p align="center"> $F \approx 46.30$ </p>
+
+- **Esfuerzo óptimo por etapa ($\hat{F}$):**
+
+<p align="center"> $\hat{F} = \sqrt{F}$ </p> <p align="center"> $\hat{F} = \sqrt{46.30}$ </p> <p align="center"> $\hat{F} \approx 6.8$ </p>
+
+- **Retardo total (D):**
+
+<p align="center"> $D = N \times \hat{F} + P$ </p> <p align="center"> $D = 2 \times 6.8 + 4$ </p> <p align="center"> $D = 17.6\tau$ </p>
+
+- **Retardo normalizado a FO4:**
+
+  <p align="center">$D_{FO4}\approx 3.52\, \text{FO4}$</p>
+
+- **Capacitancia de entrada de la segunda etapa ($C_{in2}$):**
+
+  <p align="center">$C_{in2} = \frac{500\lambda \times \frac{5}{3}}{6.8} = 122.55\lambda$</p>
+
+- **Capacitancia de entrada de la primera etapa ($C_{in}$):**
+
+  <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} = 30\lambda$</p>
+
+
