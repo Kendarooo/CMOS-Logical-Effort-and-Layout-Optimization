@@ -49,12 +49,31 @@ Los resultados obtenidos fueron:
 
 - **Capacitancia de entrada de la segunda etapa ($C_{in2}$):**
 
-  <p align="center">$C_{in2} = \frac{500\lambda \times \frac{5}{3}}{6.8} = 122.55\lambda$</p>
+  <p align="center">
+  $C_{in2} = \frac{C_{load}}{\hat{F}}$
+  </p>
+
+  <p align="center">
+  $C_{in2} = \frac{500\lambda}{6.8}$
+  </p>
+
+  <p align="center">
+  $C_{in2} = 73.53\lambda$
+  </p>
 
 - **Capacitancia de entrada de la primera etapa ($C_{in}$):**
+ <p align="center">
+  $C_{in} = \frac{C_{in2}}{\hat{F}}$
+  </p>
 
-  <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} = 30\lambda$</p>
-<p align="center">
+  <p align="center">
+  $C_{in} = \frac{73.53\lambda}{6.8}$
+  </p>
+
+  <p align="center">
+  $C_{in} = 10.81\lambda$
+  </p>
+
   <img src="imag/comp_simples_salidas.png" alt="Diagrama" width="650">
 </p>
 
