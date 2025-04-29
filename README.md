@@ -54,5 +54,7 @@ Los resultados obtenidos fueron:
 - **Capacitancia de entrada de la primera etapa ($C_{in}$):**
 
   <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} = 30\lambda$</p>
-
+<p align="center">
+  <img src="imag/comp_simples_salidas.png" alt="Diagrama" width="650">
+</p>
 
