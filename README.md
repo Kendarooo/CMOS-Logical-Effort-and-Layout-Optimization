@@ -52,30 +52,16 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
 
 - **Capacitancia de entrada de la segunda etapa ($C_{in2}$):**
 
-  <p align="center">
-  $C_{in2} = \frac{C_{load}}{\hat{F}}$
-  </p>
 
-  <p align="center">
-  $C_{in2} = \frac{500\lambda}{6.8}$
-  </p>
 
+ <p align="center">$C_{in2} = \frac{500\lambda \times \frac{5}{3}}{6.8} = 122.5\lambda$</p>
   <p align="center">
-  $C_{in2} = 73.53\lambda$
+  
   </p>
 
 - **Capacitancia de entrada de la primera etapa ($C_{in}$):**
- <p align="center">
-  $C_{in} = \frac{C_{in2}}{\hat{F}}$
-  </p>
 
-  <p align="center">
-  $C_{in} = \frac{73.53\lambda}{6.8}$
-  </p>
-
-  <p align="center">
-  $C_{in} = 10.81\lambda$
-  </p>
+  <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} = 30\lambda$</p>
 
 
 <p align="center">
@@ -84,19 +70,17 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
 Para ajustar el tamaño de los transistores, utilizamos el principio de que la capacitancia de entrada de una compuerta lógica es proporcional al tamaño del transistor:
 <p align="center"> $C_{in} \propto W$ </p>
 La capacitancia total se distribuye entre estos transistores utilizando la relación de tamaños PMOS:NMOS = 2:1. Para la NOR inicial, se tiene:
-<p align="center">$C_{in} = W_N + W_P = x + 2x = 3x$</p>
-
+<p align="center">$C_{in} = W_N + W_P = x + 4x = 5x$</p>
 Sustituyendo:
 
-<p align="center">$3x = 10.81 \Rightarrow x = \frac{10.81}{3} \approx 3.60$</p>
+<p align="center">$5x = 30 \Rightarrow x = \frac{30}{5} = 6$</p>
 
-<p align="center"> $W_N = 3.60\lambda$</p>
-<p align="center">$W_P = 7.21\lambda$</p>
+<p align="center">$W_N = 6\lambda$</p> 
+<p align="center">$W_P = 24\lambda$</p>
 
 De la misma manera, se obtienen los tamaños para la NOR final: 
-<p align="center">$W_N = 24.51\lambda$</p>
-<p align="center">$W_P = 49.02\lambda$</p>
-
+<p align="center">$W_N = 24\lambda$</p>
+<p align="center">$W_P = 98\lambda$</p>
 Asimismo, se obtiene la potencia mediante el uso de cadence: 
 
 
