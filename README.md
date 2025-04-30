@@ -74,6 +74,7 @@ Los resultados obtenidos fueron:
   $C_{in} = 10.81\lambda$
   </p>
 
+<p align="center">
   <img src="imag/comp_simples_salidas.png" alt="Diagrama" width="650">
 </p>
 
