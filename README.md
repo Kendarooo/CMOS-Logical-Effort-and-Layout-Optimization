@@ -158,3 +158,13 @@ Continuando con la resolución del problema, se tiene la compuerta compleja, la 
   <p align="center">$C_{in} = \frac{86\lambda \cdot 1}{5.77} \approx 30\lambda$</p>
 
 
+<p align="center">
+  <img src="imag/comp_compleja_salidas.png" alt="Diagrama" width="650">
+</p>
+
+Nuevamente, para el análisis del dimensionamiento de los transistores se utiliza la relación 4:1. Para la NOR inicial se obtiene:
+<p align="center">$W_N = 6\lambda$</p>
+<p align="center">$W_P = 24\lambda$</p>
+Y para la siguiente etapa, resulta: 
+<p align="center">$W_N = --\lambda$</p>
+<p align="center">$W_P = --\lambda$</p>
