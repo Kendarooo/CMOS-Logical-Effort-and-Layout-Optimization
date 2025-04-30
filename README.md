@@ -47,6 +47,9 @@ Los resultados obtenidos fueron:
 
   <p align="center">$D_{FO4}\approx 3.52\, \text{FO4}$</p>
 
+
+Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga final de $500\lambda$, se calculan las siguientes capacitancias:
+
 - **Capacitancia de entrada de la segunda etapa ($C_{in2}$):**
 
   <p align="center">
@@ -74,7 +77,29 @@ Los resultados obtenidos fueron:
   $C_{in} = 10.81\lambda$
   </p>
 
+
 <p align="center">
   <img src="imag/comp_simples_salidas.png" alt="Diagrama" width="650">
 </p>
+Para ajustar el tamaño de los transistores, utilizamos el principio de que la capacitancia de entrada de una compuerta lógica es proporcional al tamaño del transistor:
+<p align="center"> $C_{in} \propto W$ </p>
+La capacitancia total se distribuye entre estos transistores utilizando la relación de tamaños PMOS:NMOS = 2:1. Para la NOR inicial, se tiene:
+<p align="center">$C_{in} = W_N + W_P = x + 2x = 3x$</p>
 
+Sustituyendo:
+
+<p align="center">$3x = 10.81 \Rightarrow x = \frac{10.81}{3} \approx 3.60$</p>
+
+<p align="center"> $W_N = 3.60\lambda$</p>
+<p align="center">$W_P = 7.21\lambda$</p>
+
+De la misma manera, se obtienen los tamaños para la NOR final: 
+<p align="center">$W_N = 24.51\lambda$</p>
+<p align="center">$W_P = 49.02\lambda$</p>
+
+Asimismo, se obtiene la potencia mediante el uso de cadence: 
+
+
+--------------------------------------------------------------
+
+Continuando con la resolución del problema, se tiene la compuerta compleja, la cual combina operaciones OR-AND-INV en una sola etapa lógica. Esta estructura se analiza como una única compuerta con esfuerzo lógico compuesto, seguida de un inversor final que actúa como segunda etapa del diseño. 
