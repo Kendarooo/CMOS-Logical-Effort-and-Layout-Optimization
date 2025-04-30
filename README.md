@@ -54,14 +54,14 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
 
 
 
- <p align="center">$C_{in2} = \frac{500\lambda \times \frac{5}{3}}{6.8} = 122.5\lambda$</p>
+ <p align="center">$C_{in2} = \frac{500\lambda \times \frac{5}{3}}{6.8} \approx 122\lambda$</p>
   <p align="center">
   
   </p>
 
 - **Capacitancia de entrada de la primera etapa ($C_{in}$):**
 
-  <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} = 30\lambda$</p>
+  <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} \approx 30\lambda$</p>
 
 
 <p align="center">
@@ -86,4 +86,75 @@ Asimismo, se obtiene la potencia mediante el uso de cadence:
 
 --------------------------------------------------------------
 
-Continuando con la resolución del problema, se tiene la compuerta compleja, la cual combina operaciones OR-AND-INV en una sola etapa lógica. Esta estructura se analiza como una única compuerta con esfuerzo lógico compuesto, seguida de un inversor final que actúa como segunda etapa del diseño. 
+Continuando con la resolución del problema, se tiene la compuerta compleja, la cual combina operaciones OR-OR-AND-INV en una sola etapa lógica. Esta estructura se analiza como una única compuerta con esfuerzo lógico compuesto, seguida de un inversor final que actúa como segunda etapa del diseño. 
+
+<p align="center">
+  <img src="imag/comp_compleja.png" alt="Diagrama" width="650">
+</p>
+
+
+
+- **Número de etapas (N):**
+
+  <p align="center">$N = 2$</p>
+
+
+
+- **Ganancia lógica (G):**
+
+  <p align="center">$G = 2$</p>
+
+
+
+- **Esfuerzo de carga (H):**
+
+  <p align="center">$H = \frac{500\lambda}{30\lambda} = \frac{50}{3}$</p>
+
+
+
+- **Balance de la red (B):**
+
+  <p align="center">$B = 1$</p>
+
+
+
+- **Retardos parasitarios (P):**
+
+  <p align="center">$P = 4 + 1 = 5$</p>
+
+
+
+
+- **Esfuerzo total (F):**
+
+  <p align="center">$F = G \cdot B \cdot H = 2 \cdot 1 \cdot \frac{50}{3} = \frac{100}{3} \approx 33.33$</p>
+
+
+
+- **Esfuerzo óptimo por etapa ($\hat{F}$):**
+
+  <p align="center">$\hat{F} = \sqrt{F} = \sqrt{\frac{100}{3}} \approx 5.77$</p>
+
+
+
+- **Retardo total (D):**
+
+  <p align="center">$D = N \cdot \hat{F} + P = 2 \cdot 5.77 + 5 = 16.54\tau$</p>
+
+- **Retardo normalizado a FO4:**
+
+  <p align="center">$D_{FO4} = \frac{16.54}{5} \approx 3.31 \, \text{FO4}$</p>
+
+
+
+- **Capacitancia de entrada de la segunda etapa ($C_{in2}$):**
+
+  <p align="center">$C_{in2} = \frac{500\lambda \cdot 1}{5.77} \approx 86\lambda$</p>
+
+
+
+- **Capacitancia de entrada de la primera etapa ($C_{in}$):**
+
+  <p align="center">$C_{in} = \frac{86\lambda \cdot 1}{5.77} \approx 30\lambda$</p>
+
+
