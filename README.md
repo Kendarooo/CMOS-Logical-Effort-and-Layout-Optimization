@@ -43,6 +43,12 @@ Los resultados obtenidos fueron:
 
 <p align="center"> $D = N \times \hat{F} + P$ </p> <p align="center"> $D = 2 \times 6.8 + 4$ </p> <p align="center"> $D = 17.6\tau$ </p>
 
+El retardo de la compuerta es $16.7\tau$, donde se considera el $\tau$ más lento, que es el de bajada para aproximar la estimación de retardo:
+
+<p align="center">$D = 19.14 \times \text{DATO DEL PROFE}$</p>
+
+
+
 - **Retardo normalizado a FO4:**
 
   <p align="center">$D_{FO4}\approx 3.52\, \text{FO4}$</p>
@@ -62,7 +68,12 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
 - **Capacitancia de entrada de la primera etapa ($C_{in}$):**
 
   <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} \approx 30\lambda$</p>
+- **Frecuencia máxima (F):**
+<p align="center">
+$F_{\text{max}} = \frac{1}{D\,\text{ps}}$
+</p>
 
+  
 
 <p align="center">
   <img src="imag/comp_simples_salidas.png" alt="Diagrama" width="650">
@@ -81,8 +92,14 @@ Sustituyendo:
 De la misma manera, se obtienen los tamaños para la NOR final: 
 <p align="center">$W_N = 24\lambda$</p>
 <p align="center">$W_P = 98\lambda$</p>
-Asimismo, se obtiene la potencia mediante el uso de cadence: 
 
+
+Para el cálculo de la potencia proemdio se utiliza la siguiente ecuación:
+
+<p align="center">
+$\textit{P} = \alpha \cdot C \cdot (V_{DD})^2 \cdot f $
+</p>
+Para este cálculo, se realiza el análisis del factor de actividad:
 
 --------------------------------------------------------------
 
