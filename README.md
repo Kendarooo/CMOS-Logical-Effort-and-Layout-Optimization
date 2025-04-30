@@ -4,7 +4,7 @@ A continuación, se presenta la segunda tarea del curso. La tarea consiste en re
 ## Parte I:
 Se presentará la resolución del problema 9.4 planteado en [1], mediante el análisis de dos posibles implementaciones de un circuito digital, utilizando como base la teoría de Esfuerzo Lógico. Se estimarán los retardos de propagación y el consumo de potencia para dos alternativas de diseño: una basada en el uso de compuertas lógicas simples en cascada y otra mediante una compuerta lógica compleja. A continuación, se expone la implementación utilizando compuertas simples:
 <p align="center">
-  <img src="imag/comp_simples (2).png" alt="Diagrama" width="650">
+  <img src="imag/comp_simples.png" alt="Diagrama" width="650">
 </p>
 
 Los resultados obtenidos fueron:
