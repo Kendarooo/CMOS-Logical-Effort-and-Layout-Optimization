@@ -188,8 +188,13 @@ Y para la siguiente etapa, resulta:
 
 ## Parte II
 
-Utilizando la aproximación de Elmore, se prosigue con el análisis de tiempos de retardo y contaminación. Donde el $\tau$ de subida es de 21.06 ps y el $\tau$ de bajada es de 60.88 ps.
+Utilizando la aproximación de Elmore, se prosigue con el análisis de tiempos de retardo y contaminación. Donde el $\tau$ de subida es de 21.06 ps y el $\tau$ de bajada es de 60.88 ps. 
 
+- **Compuerta simple:** 
+En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda depende de la primera. Para este caso, se trabaja sobre la primera NOR de entrada y se estudia cada respectivo tiempo. Dado que las dos compuertas son iguales, solo se realizan los cálculas de una, con el objetivo de evitar redundancias.
+<p align="center">
+  <img src="imag/elmore_simple1.png" alt="Diagrama" width="650">
+</p>
 
 
 
