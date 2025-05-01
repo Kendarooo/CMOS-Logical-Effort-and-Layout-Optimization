@@ -185,3 +185,12 @@ Nuevamente, para el análisis del dimensionamiento de los transistores se utiliz
 Y para la siguiente etapa, resulta: 
 <p align="center">$W_N = --\lambda$</p>
 <p align="center">$W_P = --\lambda$</p>
+
+## Parte II
+
+Utilizando la aproximación de Elmore, se prosigue con el análisis de tiempos de retardo y contaminación. Donde el $\tau$ de subida es de 21.06 ps y el $\tau$ de bajada es de 60.88 ps.
+
+
+
+
+
