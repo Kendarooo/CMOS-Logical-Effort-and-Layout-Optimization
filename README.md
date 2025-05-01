@@ -195,6 +195,10 @@ En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda
 <p align="center">
   <img src="imag/elmore_simple1.png" alt="Diagrama" width="650">
 </p>
+<p align="center">
+  <img src="imag/elmore_simple2.png" alt="Diagrama" width="650">
+</p>
+
 
 
 
