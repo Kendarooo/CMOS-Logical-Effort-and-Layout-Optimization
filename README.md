@@ -198,6 +198,11 @@ En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda
 <p align="center">
   <img src="imag/elmore_simple2.png" alt="Diagrama" width="650">
 </p>
+Seguidamente, se trabaja sobre la salida de la segunda NOR, tal como lo muestra la siguiente imagen. Asimismo, se estudian sus respectivos tiempos. 
+<p align="center">
+  <img src="imag/elmore_simple3.png" alt="Diagrama" width="650">
+</p>
+
 
 El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño
 
