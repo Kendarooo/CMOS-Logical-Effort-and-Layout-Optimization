@@ -205,7 +205,7 @@ En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda
 </p>
 
 <p align="center">
-  <img src="imag/NOR" alt="NOR.png" width="650">
+  <img src="imag/NOR.png" alt="NOR" width="650">
 </p>
 
 
