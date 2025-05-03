@@ -201,11 +201,11 @@ En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda
 
 
 <p align="center">
-  <img src="imag/Compleja" alt="Diagrama de palos" width="650">
+  <img src="imag/Compleja" alt="Compleja" width="650">
 </p>
 
 <p align="center">
-  <img src="imag/NOR" alt="Diagrama" width="650">
+  <img src="imag/NOR" alt="NOR" width="650">
 </p>
 
 
