@@ -200,11 +200,39 @@ En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda
 </p>
 Seguidamente, se trabaja sobre la salida de la segunda NOR, tal como lo muestra la siguiente imagen. Asimismo, se estudian sus respectivos tiempos. 
 <p align="center">
+  <img src="imag/elmore_simple2.jpeg" alt="Diagrama" width="650">
+</p>
+
+<p align="center">
   <img src="imag/elmore_simple3.png" alt="Diagrama" width="650">
 </p>
 
+Para determinar los tiempos de retardo y de contaminación, se identificaron las combinaciones de entrada que activan los caminos críticos de cada caso. Posteriormente, se sumaron los tiempos correspondientes a cada etapa involucrada, obteniendo así los siguientes resultados:
+### tpdf
+**Entradas:** A = 0, B = 0, C = 1, D = 0, E = 1, F = 0  
 
-El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño
+`tpdf = 791.44 ps + 126.06 ps = 917.5 ps`
+
+
+### tcdf
+**Entradas:** A = 0, B = 0, C = 0, D = 0, E = 1, F = 1  
+
+`tcdf = 791.44 ps + 63.03 ps = 854.47 ps`
+
+
+### tpdr
+**Entradas:** A = 1, B = 0, C = 1, D = 0, E = 0, F = 0  
+`tpdr = 231.11 ps + 487.04 ps = 718.15 ps`
+
+
+### tcdr
+**Entradas:** A = 1, B = 1, C = 1, D = 1, E = 0, F = 0  
+
+`tcdr = 115.55 ps + 487.04 ps = 602.59 ps`
+
+
+
+El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño.
 
 <p align="center">
   <img src="imag/Compleja.png" alt="Compleja" width="650">
