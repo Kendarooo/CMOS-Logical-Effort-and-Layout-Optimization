@@ -199,10 +199,16 @@ En esta configuración se debe tomar en cuenta dos etapas, en la cual la segunda
   <img src="imag/elmore_simple2.png" alt="Diagrama" width="650">
 </p>
 
+El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño
 
 <p align="center">
   <img src="imag/Compleja.png" alt="Compleja" width="650">
 </p>
+
+Este diseño de la compuerta compleja también necesita el diseño de un inversor para obtener la función requerida, siendo esta la de la siguiente imagen.
+
+
+La compuerta sencilla está compuesta por 3 NOR, por lo cual se usa el mismo diagrama de palitos para las 3 NOR necesarios, siendo este el de la siguiente imagen, igualmente minimizando las capacitancias del diseño.
 
 <p align="center">
   <img src="imag/NOR.png" alt="NOR" width="650">
