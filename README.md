@@ -207,6 +207,9 @@ El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha 
 
 Este diseño de la compuerta compleja también necesita el diseño de un inversor para obtener la función requerida, siendo esta la de la siguiente imagen.
 
+<p align="center">
+  <img src="imag/NOT.png" alt="NOT" width="650">
+</p>
 
 La compuerta sencilla está compuesta por 3 NOR, por lo cual se usa el mismo diagrama de palitos para las 3 NOR necesarios, siendo este el de la siguiente imagen, igualmente minimizando las capacitancias del diseño.
 
