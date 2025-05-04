@@ -1,0 +1,6 @@
+//Verilog HDL for "Tarea2_Sencilla", "NOR1" "functional"
+
+
+module NOR1 ( );
+
+endmodule
