@@ -78,6 +78,7 @@ $F_{\text{max}} = \frac{1}{D\,\text{ps}}$
 <p align="center">
   <img src="imag/comp_simples_salidas.png" alt="Diagrama" width="650">
 </p>
+
 Para ajustar el tamaño de los transistores, utilizamos el principio de que la capacitancia de entrada de una compuerta lógica es proporcional al tamaño del transistor:
 <p align="center"> $C_{in} \propto W$ </p>
 La capacitancia total se distribuye entre estos transistores utilizando la relación de tamaños PMOS:NMOS = 2:1. Para la NOR inicial, se tiene:
@@ -92,7 +93,6 @@ Sustituyendo:
 De la misma manera, se obtienen los tamaños para la NOR final: 
 <p align="center">$W_N = 24\lambda$</p>
 <p align="center">$W_P = 98\lambda$</p>
-
 
 Para el cálculo de la potencia proemdio se utiliza la siguiente ecuación:
 
@@ -179,12 +179,13 @@ Continuando con la resolución del problema, se tiene la compuerta compleja, la 
   <img src="imag/comp_compleja_salidas.png" alt="Diagrama" width="650">
 </p>
 
-Nuevamente, para el análisis del dimensionamiento de los transistores se utiliza la relación 4:1. Para la NOR inicial se obtiene:
+  Nuevamente, se realiza el análisis del dimensionamiento de transistores. Para la NOR inicial se obtiene:
 <p align="center">$W_N = 6\lambda$</p>
 <p align="center">$W_P = 24\lambda$</p>
 Y para la siguiente etapa, resulta: 
-<p align="center">$W_N = --\lambda$</p>
-<p align="center">$W_P = --\lambda$</p>
+<p align="center">$W_N = 58\lambda$</p>
+<p align="center">$W_P = 28\lambda$</p>
+
 
 ## Parte II
 
@@ -270,6 +271,23 @@ Se repiten los cálculos de tiempo de propagación y contaminación para cada ca
 **Entradas:** A = 1, B = 1, C = 1, D = 1  
 
 `tcdr = 168.08 ps + 182.64 ps = 350.72 ps`
+## Parte III:
+
+En esta implementación, se observa que los valores de capacitancia deseada implican un número elevado de unidades de λ. Considerando que $\lambda = 90 nm$. Para no superar la altura permitida, se opta por distribuir los transistores a lo ancho del área. Esto se logra replicando transistores en paralelo, lo que permite alcanzar la capacitancia deseada sin incrementar la altura del diseño. 
+
+- **Compuerta sencilla:**
+
+– Una capacitancia de entrada de 30λ equivale a 2700 nm.  
+– Una capacitancia de entrada de 122λ equivale a 10980 nm.  
+
+  Para la primer capacitancia de entrada tenemos:  
+  PMOS: 4 transistores de 540 nm → `4 × 540 = 2160 nm`  
+  NMOS: 2 transistores de 270 nm → `2 × 270 = 540 nm`  
+  **Total:** `2160 + 540 = 2700 nm`
+
+- **Compuerta compleja:**
+
+## Parte IV:
 
 El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño.
 
