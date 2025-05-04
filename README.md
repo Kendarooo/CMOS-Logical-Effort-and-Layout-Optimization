@@ -230,7 +230,46 @@ Para determinar los tiempos de retardo y de contaminación, se identificaron las
 
 `tcdr = 115.55 ps + 487.04 ps = 602.59 ps`
 
+----------------------------------------------------------------------
+- **Compuerta simple:** Esta configuración se estudia en dos partes. Para la primera, tenemos la compuerta compleja, tal como se muestra en la siguiente figura. Asimismo, se muestran sus respectivos cálculos.
 
+  <p align="center">
+  <img src="imag/imagenKendall.png" alt="Compleja" width="650">
+</p>
+  <p align="center">
+  <img src="imag/elmore_simple5.png" alt="Compleja" width="650">
+</p>
+En la segunda parte del análisis, estudiamos el inversor de la compuerta.
+    <p align="center">
+  <img src="imag/elmore_simple6.png" alt="Compleja" width="650">
+</p>
+
+Se repiten los cálculos de tiempo de propagación y contaminación para cada camino crítico.
+
+###  tpdf
+**Entradas:** A = 1, B = 1, C = 0, D = 0  
+
+`tpdf = 63.3 ps + 1034.96 ps = 1098.26 ps`
+
+
+
+###  tcdf
+**Entradas:** A = 0, B = 0, C = 0, D = 0  
+
+`tcdf = 517.48 ps + 63.3 ps = 580.78 ps`
+
+
+
+### tpdr
+**Entradas:** A = 1, B = 0, C = 1, D = 0  
+
+`tpdr = 336.16 ps + 182.64 ps = 518.8 ps`
+
+
+###  tcdr 
+**Entradas:** A = 1, B = 1, C = 1, D = 1  
+
+`tcdr = 168.08 ps + 182.64 ps = 350.72 ps`
 
 El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño.
 
