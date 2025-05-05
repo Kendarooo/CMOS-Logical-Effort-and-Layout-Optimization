@@ -1,0 +1,6 @@
+//Verilog HDL for "compuerta_sencilla", "stim" "functional"
+
+
+module stim ( );
+
+endmodule

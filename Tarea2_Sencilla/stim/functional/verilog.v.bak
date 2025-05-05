@@ -1,6 +1,0 @@
-//Verilog HDL for "Tarea2_Sencilla", "stim" "functional"
-
-
-module stim ( );
-
-endmodule
