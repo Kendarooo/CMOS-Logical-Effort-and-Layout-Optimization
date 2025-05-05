@@ -284,6 +284,10 @@ En esta implementación, se observa que los valores de capacitancia deseada impl
   PMOS: 4 transistores de 540 nm → `4 × 540 = 2160 nm`  
   NMOS: 2 transistores de 270 nm → `2 × 270 = 540 nm`  
   **Total:** `2160 + 540 = 2700 nm`
+Ahora, para la capacitancia de entrada de 122λ, se tiene:
+ PMOS: 12 transistores de 720 nm → `12 × 720 = 8640 nm`  
+  NMOS: 6 transistores de 360 nm → `6 × 360 = 2160 nm`  
+  **Total:** `8640 + 2160 = 10800 nm`
 
 - **Compuerta compleja:**
 
