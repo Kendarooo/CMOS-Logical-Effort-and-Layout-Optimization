@@ -306,9 +306,9 @@ Ahora, para la capacitancia de entrada de 122λ, se tiene:
 
 | Tiempo     | Elmore         | Simulado     |
 |------------|----------------|--------------|
-|  tpdf    |     |       |
-|  tcdf    |      |      |
-|  tpdr    |      |      |
+|  tpdf    |    |      133.1 ps  |
+|  tcdf    |      |  46.7ps    |
+|  tpdr    |      |   93ps   |
 
 
 
