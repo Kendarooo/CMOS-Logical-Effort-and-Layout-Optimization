@@ -291,6 +291,27 @@ Ahora, para la capacitancia de entrada de 122λ, se tiene:
 
 - **Compuerta compleja:**
 
+- **Tabla resumen con los tiempos de propagación y contaminación:**
+
+– Compleja
+
+| Tiempo     | Elmore         | Simulado     |
+|------------|----------------|--------------|
+| tpdf    |       |      |
+| tcdf    |     |       |
+| tpdr    |      |       |
+| tcdr    |      |    |
+
+– Sencilla
+
+| Tiempo     | Elmore         | Simulado     |
+|------------|----------------|--------------|
+|  tpdf    |     |       |
+|  tcdf    |      |      |
+|  tpdr    |      |      |
+
+
+
 ## Parte IV:
 
 El diagrama de palitos de la compuerta compleja sería el siguiente, este se ha diseñado tomando en cuenta que debe de minimizaar las capacitancias en el diseño.
