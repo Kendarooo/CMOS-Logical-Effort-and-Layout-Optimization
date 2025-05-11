@@ -212,27 +212,27 @@ Para determinar los tiempos de retardo y de contaminación, se identificaron las
 ### tpdf
 **Entradas:** A = 0, B = 0, C = 1, D = 0, E = 1, F = 0  
 
-`tpdf = 791.44 ps + 126.06 ps = 917.5 ps`
+`tpdf = 331.44 ps + 103.8 ps = 435.24 ps`
 
 
 ### tcdf
 **Entradas:** A = 0, B = 0, C = 0, D = 0, E = 1, F = 1  
 
-`tcdf = 791.44 ps + 63.03 ps = 854.47 ps`
+`tcdf = 331.44 ps + 51.9 ps = 383.34 ps`
 
 
 ### tpdr
 **Entradas:** A = 1, B = 0, C = 1, D = 0, E = 0, F = 0  
-`tpdr = 231.11 ps + 487.04 ps = 718.15 ps`
+`tpdr = 190.3 ps + 203.84 ps = 394.14 ps`
 
 
 ### tcdr
 **Entradas:** A = 1, B = 1, C = 1, D = 1, E = 0, F = 0  
 
-`tcdr = 115.55 ps + 487.04 ps = 602.59 ps`
+`tcdr = 95.15 ps + 203.84 ps = 298.99 ps`
 
 ----------------------------------------------------------------------
-- **Compuerta simple:** Esta configuración se estudia en dos partes. Para la primera, tenemos la compuerta compleja, tal como se muestra en la siguiente figura. Asimismo, se muestran sus respectivos cálculos.
+- **Compuerta Compleja:** Esta configuración se estudia en dos partes. Para la primera, tenemos la compuerta compleja, tal como se muestra en la siguiente figura. Asimismo, se muestran sus respectivos cálculos.
 
   <p align="center">
   <img src="imag/imagenKendall.png" alt="Compleja" width="650">
@@ -250,27 +250,27 @@ Se repiten los cálculos de tiempo de propagación y contaminación para cada ca
 ###  tpdf
 **Entradas:** A = 1, B = 1, C = 0, D = 0  
 
-`tpdf = 63.3 ps + 1034.96 ps = 1098.26 ps`
+`tpdf = 433.16 ps + 51.9 ps = 488.06 ps`
 
 
 
 ###  tcdf
 **Entradas:** A = 0, B = 0, C = 0, D = 0  
 
-`tcdf = 517.48 ps + 63.3 ps = 580.78 ps`
+`tcdf = 216.58 ps + 51.9 ps = 268.48 ps`
 
 
 
 ### tpdr
 **Entradas:** A = 1, B = 0, C = 1, D = 0  
 
-`tpdr = 336.16 ps + 182.64 ps = 518.8 ps`
+`tpdr = 276.8 ps + 76.44 ps = 353.24 ps`
 
 
 ###  tcdr 
 **Entradas:** A = 1, B = 1, C = 1, D = 1  
 
-`tcdr = 168.08 ps + 182.64 ps = 350.72 ps`
+`tcdr = 134.4 ps + 76.44 ps = 210.84 ps`
 ## Parte III:
 
 En esta implementación, se observa que los valores de capacitancia deseada implican un número elevado de unidades de λ. Considerando que $\lambda = 90 nm$. Para no superar la altura permitida, se opta por distribuir los transistores a lo ancho del área. Esto se logra replicando transistores en paralelo, lo que permite alcanzar la capacitancia deseada sin incrementar la altura del diseño. 
