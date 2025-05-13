@@ -410,6 +410,19 @@ La compuerta sencilla está compuesta por 3 NOR, por lo cual se usa el mismo dia
   <img src="imag/NOR.png" alt="NOR" width="650">
 </p>
 
+## Parte VI:
+Se analiza el consumo energético de compuertas simples y complejas en circuitos digitales, considerando la probabilidad de que las entradas se encuentren en el estado "alto" para determinar el consumo de energía correspondiente a cada tipo de compuerta.
 
+La probabilidad de cada entrada se expresa como:
+
+<p align="center">
+  $P_{\text{int}} = \frac{1}{4}$
+</p>
+
+Con la probabilidad asociada a cada entrada, se puede determinar el factor de actividad utilizando la frecuencia máxima posible:
+
+$$
+P_s = \alpha \cdot C \cdot V_{dd}^2 \cdot f = \alpha \cdot (C_{\text{area}} \cdot A_{\text{chip}}) \cdot V_{dd}^2 \cdot f
+$$
 
 
