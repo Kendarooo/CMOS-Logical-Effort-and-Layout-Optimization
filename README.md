@@ -45,7 +45,7 @@ Los resultados obtenidos fueron:
 
 El retardo de la compuerta es $16.7\tau$, donde se considera el $\tau$ más lento, que es el de bajada para aproximar la estimación de retardo:
 
-<p align="center">$D = 19.14 \times 25.48ps = 487.7 ps $</p>
+<p align="center">$D = 17.6 \times 25.48ps = 448.448 ps $</p>
 
 
 
@@ -70,7 +70,7 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
   <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} \approx 30\lambda$</p>
 - **Frecuencia máxima (F):**
 <p align="center">
-  $F_{\text{max}} = \frac{1}{487.7 \, \text{ps}} \approx 2.05 \, \text{GHz}$
+  $F_{\text{max}} = \frac{1}{448.448 \, \text{ps}} \approx 2.23 \, \text{GHz}$
 </p>
 
   
