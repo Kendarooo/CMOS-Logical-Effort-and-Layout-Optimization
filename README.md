@@ -413,21 +413,31 @@ La compuerta sencilla está compuesta por 3 NOR, por lo cual se usa el mismo dia
 ## Parte V (Trazado Circuitos):
 Se realiza el trazado del circuito completo, primeramente, se realiza el trazado para la compuerta simple como se observa en la siguiente imagen, utilizando los diseños propuestos en la parte 4 para de esta manera minimizar las capacitancias del diseño.
 
+Esta configuración es la primera NOR del diseño siendo la que posee en el diseño la entrada A y entrada B, con salida E la cual se conecta al NOR final
+
 <p align="center">
   <img src="imag/layoutsencilla1.jpg" alt="Trazado completo compuerta simple" width="650">
 </p>
+
+Este diseño corresponde a la segunda NOR la cual tiene como entradas C y D con salida F la cual va hacia la NOR final.
 
 <p align="center">
   <img src="imag/layoutsencilla2.jpg" alt="Trazado completo compuerta simple" width="650">
 </p>
 
+Esta es la NOR que posee la salida Q, con entradas E y F.
+
 <p align="center">
   <img src="imag/layoutsencilla3.jpg" alt="Trazado completo compuerta simple" width="650">
 </p>
 
+Este es el resultado del extracted para la simulación de las compuertas post parasíticas.
+
 <p align="center">
   <img src="imag/layoutsencilla4.jpg" alt="Trazado completo compuerta simple" width="650">
 </p>
+
+Para el resultado de la simulación es la siguiente imagen la cual simula las entradas A, B, C y D junto con la salida Q, esta posee grandes diferencias con respecto a la simulación inicial
 
 <p align="center">
   <img src="imag/layoutsencilla5.jpg" alt="Trazado completo compuerta simple" width="650">
