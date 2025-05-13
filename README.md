@@ -429,6 +429,11 @@ Se realiza el trazado del circuito completo, primeramente, se realiza el trazado
   <img src="imag/layoutsencilla4.jpg" alt="Trazado completo compuerta simple" width="650">
 </p>
 
+<p align="center">
+  <img src="imag/layoutsencilla5.jpg" alt="Trazado completo compuerta simple" width="650">
+</p>
+
+
 De igual manera, se realiza el trazado de la compuerta compleja, utilizando el diseño propuesto anteriormente.
 
 <p align="center">
