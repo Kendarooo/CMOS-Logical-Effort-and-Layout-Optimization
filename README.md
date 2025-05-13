@@ -414,13 +414,13 @@ La compuerta sencilla está compuesta por 3 NOR, por lo cual se usa el mismo dia
 Se realiza el trazado del circuito completo, primeramente, se realiza el trazado para la compuerta simple como se observa en la siguiente imagen, utilizando los diseños propuestos en la parte 4 para de esta manera minimizar las capacitancias del diseño.
 
 <p align="center">
-  <img src="imag/layoutsimp.png" alt="Tracado completo compuerta simple" width="650">
+  <img src="imag/layoutsimp.png" alt="Trazado completo compuerta simple" width="650">
 </p>
 
 De igual manera, se realiza el trazado de la compuerta compleja, utilizando el diseño propuesto anteriormente.
 
 <p align="center">
-  <img src="imag/layoutcomp.png" alt="Tracado completo compuerta compleja" width="650">
+  <img src="imag/layoutcomp.png" alt="Trazado completo compuerta compleja" width="650">
 </p>
 
 ## Parte VI:
