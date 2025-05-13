@@ -73,6 +73,15 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
   $F_{\text{max}} = \frac{1}{448.448 \, \text{ps}} \approx 2.23 \, \text{GHz}$
 </p>
 
+Para el cálculo de la potencia proemdio se utiliza la siguiente ecuación:
+
+<p align="center">
+$\textit{P} = \alpha \cdot C \cdot (V_{DD})^2 \cdot f $
+</p>
+Para este cálculo, se realiza el análisis del factor de actividad:
+<p align="center">
+  <img src="imag/FA_sencilla.png" alt="Diagrama" width="650">
+</p>
   
 
 <p align="center">
@@ -94,12 +103,7 @@ De la misma manera, se obtienen los tamaños para la NOR final:
 <p align="center">$W_N = 24\lambda$</p>
 <p align="center">$W_P = 98\lambda$</p>
 
-Para el cálculo de la potencia proemdio se utiliza la siguiente ecuación:
 
-<p align="center">
-$\textit{P} = \alpha \cdot C \cdot (V_{DD})^2 \cdot f $
-</p>
-Para este cálculo, se realiza el análisis del factor de actividad:
 
 --------------------------------------------------------------
 
@@ -158,6 +162,13 @@ Continuando con la resolución del problema, se tiene la compuerta compleja, la 
 
   <p align="center">$D = N \cdot \hat{F} + P = 2 \cdot 5.77 + 5 = 16.54\tau$</p>
 
+Pra aproximar la estimación de retardo:
+
+<p align="center">$D = 16.54 \times 25.48ps = 421.44 ps $</p>
+
+
+  
+
 - **Retardo normalizado a FO4:**
 
   <p align="center">$D_{FO4} = \frac{16.54}{5} \approx 3.31 \, \text{FO4}$</p>
@@ -174,7 +185,26 @@ Continuando con la resolución del problema, se tiene la compuerta compleja, la 
 
   <p align="center">$C_{in} = \frac{86\lambda \cdot 1}{5.77} \approx 30\lambda$</p>
 
+- **Frecuencia máxima (F):**
+<p align="center">
+  $F_{\text{max}} = \frac{1}{421.44 \, \text{ps}} \approx 2.37 \, \text{GHz}$
+</p>
 
+
+Para el cálculo de la potencia proemdio se utiliza la siguiente ecuación:
+
+<p align="center">
+$\textit{P} = \alpha \cdot C \cdot (V_{DD})^2 \cdot f $
+</p>
+Analizando previamente el factor de actividad, sustituimos valores:
+
+$$
+\textit{P} = \frac{15}{256} \cdot 1.315 \, \text{fF} \cdot (1.8)^2 \cdot 2.37 \, \text{GHz}
+$$
+Obteniendo: 
+$$
+\textit{P} = 591.7nW
+$$
 <p align="center">
   <img src="imag/comp_compleja_salidas.png" alt="Diagrama" width="650">
 </p>
@@ -232,6 +262,8 @@ Para determinar los tiempos de retardo y de contaminación, se identificaron las
 `tcdr = 95.15 ps + 203.84 ps = 298.99 ps`
 
 ----------------------------------------------------------------------
+
+
 - **Compuerta Compleja:** Esta configuración se estudia en dos partes. Para la primera, tenemos la compuerta compleja, tal como se muestra en la siguiente figura. Asimismo, se muestran sus respectivos cálculos.
 
   <p align="center">
