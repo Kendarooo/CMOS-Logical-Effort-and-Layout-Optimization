@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<setupdb version="7">history
+	<active>Active Setup</active>
+	<history>History
+		<historyentry assemblerOrExplorer="explorer" roOrView="view" runningOrFinished="finished">ExplorerRun.0
+			<timestamp>May 12 21:35:06 2025</timestamp>
+			<uuid>{077618bf-a8a6-4f27-93f5-a4f24909d241}</uuid>
+			<locked>0</locked>
+			<mode>Single Run, Sweeps and Corners</mode>
+			<resultsname>/mnt/vol_NFS_cadencedata/ESTUDIANTES/VLSI010/xh018_tut_env/compuerta_sencilla/sencilla_tb/maestro/results/maestro/$AXL_HISTORY_NAME.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.rdb</simresults>
+			<runlog>/mnt/vol_NFS_cadencedata/ESTUDIANTES/VLSI010/xh018_tut_env/compuerta_sencilla/sencilla_tb/maestro/results/maestro/$AXL_HISTORY_NAME.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/$AXL_HISTORY_NAME.log</runlogfile>
+			<psfdir>/mnt/vol_NFS_cadencedata/ESTUDIANTES/VLSI010/xh018_tut_env/Sim/compuerta_sencilla/sencilla_tb/maestro/results/maestro/$AXL_HISTORY_NAME</psfdir>
+			<simdir>$AXL_PROJECT_DIR/compuerta_sencilla/sencilla_tb/maestro/results/maestro/$AXL_HISTORY_NAME</simdir>
+		</historyentry>
+	</history>
+</setupdb>
