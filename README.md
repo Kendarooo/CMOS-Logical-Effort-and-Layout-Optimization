@@ -289,26 +289,51 @@ Ahora, para la capacitancia de entrada de 122λ, se tiene:
   NMOS: 6 transistores de 360 nm → `6 × 360 = 2160 nm`  
   **Total:** `8640 + 2160 = 10800 nm`
 
-- **Compuerta compleja:**
+
+- **Simulación con los tiempos de propagación y contaminación:**
+  Para la simulación se varió el testbench, específicamente el código de estímulo para obtener los retardos para cada caso, posteriormente se utilizó la herramienta de measurements para automatizar y agilizar la obtención de los tiempos.
+ <p align="center">
+  <img src="imag/tiempos_propag_contam_sencilla.png" alt="Diagrama" width="650">
+</p>
 
 - **Tabla resumen con los tiempos de propagación y contaminación:**
-
-– Compleja
-
-| Tiempo     | Elmore         | Simulado     |
-|------------|----------------|--------------|
-| tpdf    |       |      |
-| tcdf    |     |       |
-| tpdr    |      |       |
-| tcdr    |      |    |
-
 – Sencilla
 
 | Tiempo     | Elmore         | Simulado     |
 |------------|----------------|--------------|
-|  tpdf    |    |      133.1 ps  |
-|  tcdf    |      |  46.7ps    |
-|  tpdr    |      |   93ps   |
+|  tpdf    |  435.24 ps  |      438.8 ps  |
+|  tcdf    |  383.34 ps   |  306.7ps    |
+|  tpdr    |   394.14 ps  |   315.3 ps   |
+|  tpdr    |  298.99 ps   |   239.7ps   |
+
+
+
+- **Compuerta compleja:**
+
+- **Simulación con los tiempos de propagación y contaminación:**
+Para la simulación se utilizó en el testbench un banco de estímulos, asimismo, se utilzó la herramienta de measurements para la medición de los tiempos.
+    <p align="center">
+  <img src="imag/tiempos_propag_contam_compleja.png" alt="Compleja" width="650">
+</p>
+   <p align="center">
+  <img src="imag/tiempos_propag_contam_compleja1.png" alt="Compleja" width="650">
+</p>
+   <p align="center">
+  <img src="imag/tiempos_propag_contam_compleja2.png" alt="Compleja" width="650">
+</p>
+
+
+
+- **Tabla resumen con los tiempos de propagación y contaminación:**
+– Compleja
+
+| Tiempo     | Elmore         | Simulado     |
+|------------|----------------|--------------|
+| tpdf    |    488.06 ps   |   481.6ps   |
+| tcdf    |    268.48 ps  |    239.4ps   |
+| tpdr    |   353.24 ps   |   328.8ps    |
+| tcdr    |   210.84 ps   |  202.7ps  |
+
 
 
 
