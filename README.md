@@ -410,11 +410,23 @@ La compuerta sencilla está compuesta por 3 NOR, por lo cual se usa el mismo dia
   <img src="imag/NOR.png" alt="NOR" width="650">
 </p>
 
-## Parte V:
+## Parte V (Trazado Circuitos):
 Se realiza el trazado del circuito completo, primeramente, se realiza el trazado para la compuerta simple como se observa en la siguiente imagen, utilizando los diseños propuestos en la parte 4 para de esta manera minimizar las capacitancias del diseño.
 
 <p align="center">
-  <img src="imag/layoutsimp.png" alt="Trazado completo compuerta simple" width="650">
+  <img src="imag/layoutsencilla1.jpg" alt="Trazado completo compuerta simple" width="650">
+</p>
+
+<p align="center">
+  <img src="imag/layoutsencilla2.jpg" alt="Trazado completo compuerta simple" width="650">
+</p>
+
+<p align="center">
+  <img src="imag/layoutsencilla3.jpg" alt="Trazado completo compuerta simple" width="650">
+</p>
+
+<p align="center">
+  <img src="imag/layoutsencilla4.jpg" alt="Trazado completo compuerta simple" width="650">
 </p>
 
 De igual manera, se realiza el trazado de la compuerta compleja, utilizando el diseño propuesto anteriormente.
@@ -423,7 +435,7 @@ De igual manera, se realiza el trazado de la compuerta compleja, utilizando el d
   <img src="imag/layoutcomp.png" alt="Trazado completo compuerta compleja" width="650">
 </p>
 
-## Parte VI:
+## Parte VI (Extra):
 Se analiza el consumo energético de compuertas simples y complejas en circuitos digitales, considerando la probabilidad de que las entradas se encuentren en el estado "alto" para determinar el consumo de energía correspondiente a cada tipo de compuerta.
 
 La probabilidad de cada entrada se expresa como:
