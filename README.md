@@ -45,7 +45,7 @@ Los resultados obtenidos fueron:
 
 El retardo de la compuerta es $16.7\tau$, donde se considera el $\tau$ más lento, que es el de bajada para aproximar la estimación de retardo:
 
-<p align="center">$D = 19.14 \times \text{DATO DEL PROFE}$</p>
+<p align="center">$D = 19.14 \times 25.48ps = 487.7 ps $</p>
 
 
 
@@ -70,7 +70,7 @@ Ahora bien, para alcanzar un esfuerzo óptimo de $\hat{F} = 6.8$, y una carga fi
   <p align="center">$C_{in} = \frac{122.55\lambda \times \frac{5}{3}}{6.8} \approx 30\lambda$</p>
 - **Frecuencia máxima (F):**
 <p align="center">
-$F_{\text{max}} = \frac{1}{D\,\text{ps}}$
+  $F_{\text{max}} = \frac{1}{487.7 \, \text{ps}} \approx 2.05 \, \text{GHz}$
 </p>
 
   
@@ -289,9 +289,14 @@ Ahora, para la capacitancia de entrada de 122λ, se tiene:
   NMOS: 6 transistores de 360 nm → `6 × 360 = 2160 nm`  
   **Total:** `8640 + 2160 = 10800 nm`
 
+  
+Si bien, la suma no da un valor exacto, es una aproximación práctica.
+<p align="center">
+  $\frac{10800 \, \text{nm}}{122}  = 88.52 \approx 90 \, \text{nm}$
+</p>
 
 - **Simulación con los tiempos de propagación y contaminación:**
-  Para la simulación se varió el testbench, específicamente el código de estímulo para obtener los retardos para cada caso, posteriormente se utilizó la herramienta de measurements para automatizar y agilizar la obtención de los tiempos.
+  Para la simulación se varió el testbench, específicamente el código de estímulo para obtener los retardos para cada caso, midiendo la diferencia entre las transiciones de entrada y salida. Posteriormente se utilizó la herramienta de measurements para automatizar y agilizar la obtención de los tiempos.
  <p align="center">
   <img src="imag/tiempos_propag_contam_sencilla.png" alt="Diagrama" width="650">
 </p>
@@ -309,17 +314,33 @@ Ahora, para la capacitancia de entrada de 122λ, se tiene:
 
 
 - **Compuerta compleja:**
+  De la misma manera que se calculó el número de transistores para la compuerta sencilla, se calculan los números de transistores para la compuerta compleja:
+– Una capacitancia de entrada de 30λ equivale a 2700 nm.  
+– Una capacitancia de entrada de 86λ equivale a 7740 nm.  
 
+  Para la primer capacitancia de entrada tenemos:  
+  PMOS: 4 transistores de 540 nm → `4 × 540 = 2160 nm`  
+  NMOS: 2 transistores de 270 nm → `2 × 270 = 540 nm`  
+  **Total:** `2160 + 540 = 2700 nm`
+Ahora, para la capacitancia de entrada de 7740λ (inversor), se tiene:
+ PMOS: 7 transistores de 720 nm → `7 × 720 = 5040 nm`  
+  NMOS: 7 transistores de 360 nm → `7 × 360 = 2520 nm`  
+  **Total:** `5040 + 2520 = 7560 nm`
+
+Al igual que en la compuerta ssencilla, se utiliza una aproximación práctica:
+<p align="center">
+  $\frac{7560 \, \text{nm}}{86}  = 87.9 \approx 90 \, \text{nm}$
+</p>
+
+  
 - **Simulación con los tiempos de propagación y contaminación:**
 Para la simulación se utilizó en el testbench un banco de estímulos, asimismo, se utilzó la herramienta de measurements para la medición de los tiempos.
     <p align="center">
   <img src="imag/tiempos_propag_contam_compleja.png" alt="Compleja" width="650">
 </p>
+
    <p align="center">
-  <img src="imag/tiempos_propag_contam_compleja1.png" alt="Compleja" width="650">
-</p>
-   <p align="center">
-  <img src="imag/tiempos_propag_contam_compleja2.png" alt="Compleja" width="650">
+  <img src="imag/tiempos_propag_contam_compleja2png.png" alt="Compleja" width="650">
 </p>
 
 
