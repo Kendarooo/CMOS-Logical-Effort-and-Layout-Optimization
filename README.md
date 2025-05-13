@@ -438,17 +438,17 @@ $$
 P_s = \alpha \cdot C \cdot V_{dd}^2 \cdot f = \alpha \cdot (C_{\text{area}} \cdot A_{\text{chip}}) \cdot V_{dd}^2 \cdot f
 $$
 
-Basándonos en la tecnología X018Tech y en el valor de referencia estándar para capacitancia por área \( C_{\text{área}} = 450 \, \text{pF/mm}^2 \), se utilizan los siguientes parámetros del diseño:
+Basándonos en la tecnología X018Tech y en el valor de referencia estándar para capacitancia por área $C_{\text{área}} = 450 \, \text{pF/mm}^2$, se utilizan los siguientes parámetros del diseño:
 
 - **Tamaño del área del chip**:  $$4.48 \ \mu m \times 29 \ \mu m $$
 
 Este valor se elige debido a su representatividad en las tecnologías de fabricación modernas, especialmente en procesos de 90nm o similares, como el utilizado en X018Tech. Finalmente, se realizan los cálculos de potencia considerando la mayor frecuencia posible para la compuerta simple y compleja, respectivamente:
 <p align="center">
-  $P_{\text{sencilla}} = \frac{63}{256} \times \left( 450 \, \text{pF/mm}^2 \times (4.48 \, \mu m \times 29 \, \mu m) \right) \times (1.8^2) \times 2.23 \times 10^9 \aprox 103.22 \, \mu W$
+  $P_{\text{sencilla}} = \frac{63}{256} \times \left( 450 \, \text{pF/mm}^2 \times (4.48 \, \mu m \times 29 \, \mu m) \right) \times (1.8^2) \times 2.23 \times 10^9 \approx 103.22 \, \mu W$
 </p>
 
 <p align="center">
-  $P_{\text{compleja}} = \frac{15}{256} \times \left( 450 \, \text{pF/mm}^2 \times (4.48 \, \mu m \times 29 \, \mu m) \right) \times (1.8^2) \times 2.37 \times 10^9 \aprox  26,30 \, \mu W$
+  $P_{\text{compleja}} = \frac{15}{256} \times \left( 450 \, \text{pF/mm}^2 \times (4.48 \, \mu m \times 29 \, \mu m) \right) \times (1.8^2) \times 2.37 \times 10^9 \approx 26.30 \, \mu W$
 </p>
 
 La compuerta sencilla consume más potencia debido a su mayor tamaño en comparación con la compuerta compleja, que, a pesar de trabajar a una mayor frecuencia, presenta un menor consumo.
